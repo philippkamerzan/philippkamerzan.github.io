@@ -440,3 +440,10 @@ bold-win.com, 1145, RESELLER, 71746737d0bab951
 conversantmedia.com, 100269, RESELLER, 03113cd04947736d
 rubiconproject.com, 27714, RESELLER, 0bfd66d529a55807
 videoheroes.tv, 212439, RESELLER, 064bc410192443d8
+video.unrulymedia.com, 592728597, RESELLER
+flower-ads.com, fw0225, RESELLER
+xandr.com, 18033, RESELLER, f5ab79cb980f11d1
+triplelift.com, 14697, RESELLER, 6c33edb13117fd86
+dauup.com, 34249, RESELLER, 4daba13e2b0dfd92
+anyclip.com, 001Te00000mIqe3IAC, RESELLER
+triplelift.com, 424, RESELLER, 6c33edb13117fd86
